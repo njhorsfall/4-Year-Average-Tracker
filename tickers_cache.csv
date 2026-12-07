@@ -6,7 +6,6 @@ ABBV,AbbVie,Health Care,S&P 500
 ACN,Accenture,Information Technology,S&P 500
 ADBE,Adobe Inc.,Information Technology,S&P 500
 AMD,Advanced Micro Devices,Information Technology,S&P 500
-AES,AES Corporation,Utilities,S&P 500
 AFL,Aflac,Financials,S&P 500
 A,Agilent Technologies,Health Care,S&P 500
 APD,Air Products,Materials,S&P 500
@@ -61,7 +60,6 @@ BAX,Baxter International,Health Care,S&P 500
 BDX,Becton Dickinson,Health Care,S&P 500
 BRK-B,Berkshire Hathaway,Financials,S&P 500
 BBY,Best Buy,Consumer Discretionary,S&P 500
-TECH,Bio-Techne,Health Care,S&P 500
 BIIB,Biogen,Health Care,S&P 500
 BLK,BlackRock,Financials,S&P 500
 BX,Blackstone Inc.,Financials,S&P 500
@@ -393,6 +391,7 @@ RSG,Republic Services,Industrials,S&P 500
 RMD,ResMed,Health Care,S&P 500
 RVTY,Revvity,Health Care,S&P 500
 HOOD,Robinhood Markets,Financials,S&P 500
+RKT,Rocket Companies,Financials,S&P 500
 ROK,Rockwell Automation,Industrials,S&P 500
 ROL,"Rollins, Inc.",Industrials,S&P 500
 ROP,Roper Technologies,Information Technology,S&P 500
@@ -407,6 +406,7 @@ SLB,Schlumberger,Energy,S&P 500
 STX,Seagate Technology,Information Technology,S&P 500
 SRE,Sempra,Utilities,S&P 500
 NOW,ServiceNow,Information Technology,S&P 500
+SN,SharkNinja,Consumer Discretionary,S&P 500
 SHW,Sherwin-Williams,Materials,S&P 500
 SPG,Simon Property Group,Real Estate,S&P 500
 SKYD,Skydance,Communication Services,S&P 500
