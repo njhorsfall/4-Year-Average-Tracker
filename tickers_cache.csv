@@ -12,7 +12,6 @@ APD,Air Products,Materials,S&P 500
 ABNB,Airbnb,Consumer Discretionary,S&P 500
 AKAM,Akamai Technologies,Information Technology,S&P 500
 ALB,Albemarle Corporation,Materials,S&P 500
-ARE,Alexandria Real Estate Equities,Real Estate,S&P 500
 ALGN,Align Technology,Health Care,S&P 500
 ALLE,Allegion,Industrials,S&P 500
 LNT,Alliant Energy,Utilities,S&P 500
@@ -96,6 +95,7 @@ CF,CF Industries,Materials,S&P 500
 CRL,Charles River Laboratories,Health Care,S&P 500
 SCHW,Charles Schwab Corporation,Financials,S&P 500
 CHTR,Charter Communications,Communication Services,S&P 500
+LNG,Cheniere Energy,Energy,S&P 500
 CVX,Chevron Corporation,Energy,S&P 500
 CMG,Chipotle Mexican Grill,Consumer Discretionary,S&P 500
 CB,Chubb Limited,Financials,S&P 500
@@ -319,7 +319,6 @@ MPWR,Monolithic Power Systems,Information Technology,S&P 500
 MNST,Monster Beverage,Consumer Staples,S&P 500
 MCO,Moody's Corporation,Financials,S&P 500
 MS,Morgan Stanley,Financials,S&P 500
-MOS,Mosaic Company (The),Materials,S&P 500
 MSI,Motorola Solutions,Information Technology,S&P 500
 MSCI,MSCI,Financials,S&P 500
 NDAQ,"Nasdaq, Inc.",Financials,S&P 500
@@ -393,6 +392,7 @@ RVTY,Revvity,Health Care,S&P 500
 HOOD,Robinhood Markets,Financials,S&P 500
 RKT,Rocket Companies,Financials,S&P 500
 ROK,Rockwell Automation,Industrials,S&P 500
+ROIV,Roivant Sciences,Health Care,S&P 500
 ROL,"Rollins, Inc.",Industrials,S&P 500
 ROP,Roper Technologies,Information Technology,S&P 500
 ROST,Ross Stores,Consumer Discretionary,S&P 500
